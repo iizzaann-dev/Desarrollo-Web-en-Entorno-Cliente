@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio04</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-01 Objeto String</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 01</h2>
+
+    
+    <script>
+        let texto = window.prompt("Escribe algo para saber su tamaño: ");
+        console.log("El tamaño del texto con espacios es: ", texto.length);
+
+        texto = texto.replaceAll(" ", "");
+        console.log("El tamaño del texto sin espacios es : ", texto.length);
+
+        for(let i = 0; i <= texto.length; i++){
+            console.log(texto.charAt(i), ": ", texto.charCodeAt(i));
+        }
+    </script>
+</body>
+</html>
