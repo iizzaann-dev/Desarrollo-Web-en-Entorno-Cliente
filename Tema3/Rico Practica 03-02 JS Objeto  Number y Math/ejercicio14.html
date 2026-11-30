@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio1 4</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-02 JS Objeto  Number y Math</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 14</h2>
+    <script>
+        let a = Number(prompt("Introduce a"));
+        let b = Number(prompt("Introduce b"));
+        let c = Number(prompt("Introduce c"));
+
+        let resultado = b ** 2 - 4 * a * c;
+
+        if (a === 0) {
+            alert("No es una ecuación de segundo grado");
+        } else if (resultado < 0) {
+            alert("No tiene soluciones reales");
+        } else {
+            let x1 = (-b + Math.sqrt(resultado)) / (2 * a);
+            let x2 = (-b - Math.sqrt(resultado)) / (2 * a);
+
+            alert("X1: " + x1);
+            alert("X2: " + x2);
+        }
+    </script>
+</body>
+</html>

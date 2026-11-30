@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio1 0</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-02 JS Objeto  Number y Math</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 10</h2>
+    <script>
+        let minimo = Infinity;
+        let maximo = -Infinity;
+        let num;
+
+        while (true) {
+            num = Number(prompt("Introduce un número (0 para terminar)"));
+
+            if (num === 0) {
+                break;
+            }
+
+            minimo = Math.min(num, minimo);
+            maximo = Math.max(num, maximo);
+        }
+
+        if (minimo === Infinity) {
+            alert("No has introducido números");
+        } else {
+            alert("Mínimo: " + minimo);
+            alert("Máximo: " + maximo);
+        }
+    </script>
+</body>
+</html>

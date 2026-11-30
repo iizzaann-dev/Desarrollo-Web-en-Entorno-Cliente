@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 3</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-03 JS Objetos Boolean y Date</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 03</h2>
+    <script>
+        const fechaNacStr = prompt("Introduce tu fecha de nacimiento (AAAA-MM-DD):");
+        const fechaNac = new Date(fechaNacStr + "T00:00:00");
+        const ahora2 = new Date();
+        const diffMs = ahora2.getTime() - fechaNac.getTime();
+        const diasVividos = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+        var fechahoy = ahora2.toLocaleDateString("es-ES");
+        document.write("Fecha de hoy: " + fechahoy + "<br>");
+        document.write("Dias vivido: " + diasVividos + "<br>");
+    </script>
+
+</body>
+</html>

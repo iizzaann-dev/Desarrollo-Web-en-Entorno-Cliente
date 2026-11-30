@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio1 7</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-02 JS Objeto  Number y Math</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 17</h2>
+    <script>
+        let iones = Number(prompt("Introduce la concentración de iones H+"));
+
+        if (iones > 0) {
+            let ph = -Math.log10(iones);
+
+            let color = Math.round((ph / 14) * 240);
+
+            document.write("<h1>Resultado del pH</h1>");
+            document.write("<h2>pH: " + ph + "</h2>");
+
+            document.write("<table border='1' style='border-collapse:collapse; width:100%; text-align:center;'>");
+
+            for (let i = 0; i <= 14; i++) {
+                let hue = i * (240 / 14);
+
+                document.write("<tr style='background-color:hsl(" + hue + ",100%,50%); color:white;'>");
+                document.write("<td style='padding:10px;'>" + i + "</td>");
+
+                if (i < 7) {
+                    document.write("<td>Ácido</td>");
+                } else if (i === 7) {
+                    document.write("<td>Neutro</td>");
+                } else {
+                    document.write("<td>Básico</td>");
+                }
+
+                document.write("</tr>");
+            }
+
+            document.write("</table>");
+        } else {
+            alert("La concentración debe ser mayor que 0");
+        }
+    </script>
+</body>
+</html>
