@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 1</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-01 String template literals bacstiks</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 01</h2>
+    <script>
+        const nombre1 = "Isabel María";
+        const edad1 = 41;
+        const ciudad1 = "Madrid";
+        const intereses1 = ["croché", "Enfermería", "Pilates"];
+
+        const nombre2 = "Carlos";
+        const edad2 = 25;
+        const ciudad2 = "Málaga";
+        const intereses2 = ["Programación", "Videojuegos", "Deporte"];
+
+        const nombre3 = "Laura";
+        const edad3 = 32;
+        const ciudad3 = "Sevilla";
+        const intereses3 = ["Lectura", "Viajes", "Música"];
+
+        // Creamos una plantilla HTML para cada usuario
+        const tarjetaUsuario = `
+            <div class="tarjeta">
+                <h2>${nombre1}</h2>
+                <p>Edad: ${edad1}</p>
+                <p>Ciudad: ${ciudad1}</p>
+                <h4>Intereses:</h4>
+                <ul>
+                    ${intereses1.map(interes => `<li>${interes}</li>`).join("")}
+                </ul>
+            </div>
+
+            <div class="tarjeta">
+                <h2>${nombre2}</h2>
+                <p>Edad: ${edad2}</p>
+                <p>Ciudad: ${ciudad2}</p>
+                <h4>Intereses:</h4>
+                <ul>
+                    ${intereses2.map(interes => `<li>${interes}</li>`).join("")}
+                </ul>
+            </div>
+
+            <div class="tarjeta">
+                <h2>${nombre3}</h2>
+                <p>Edad: ${edad3}</p>
+                <p>Ciudad: ${ciudad3}</p>
+                <h4>Intereses:</h4>
+                <ul>
+                    ${intereses3.map(interes => `<li>${interes}</li>`).join("")}
+                </ul>
+            </div>
+        `;
+
+        // Mostramos las tres tarjetas
+        document.writeln(tarjetaUsuario); 
+
+        
+
+    </script>
+</body>
+</html>

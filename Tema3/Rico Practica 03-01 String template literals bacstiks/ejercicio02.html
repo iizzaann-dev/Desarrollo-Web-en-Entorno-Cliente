@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 2</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-01 String template literals bacstiks</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 02</h2>
+    <script>
+        const producto = "auriculares inalámbricos";
+        const precio = 59.99;
+        const marca = "SoundMax";
+
+        let resultado = `Los ${producto} de la marca ${marca} cuestan ${precio} €.`;
+
+        resultado = resultado.split(" ").map(palabra => palabra.charAt(0).toUpperCase() + palabra.slice(1)).join(" ");
+
+        resultado = resultado.replace("€", "euros");
+        console.log(resultado);
+        
+    </script>
+</body>
+</html>
