@@ -11,11 +11,12 @@
     <h2>Izan Rico Blanco</h2>
     <h2 class="titulo_ejercicios">Ejercicio 07</h2>
     <script>
-        
-        let entrada1 = window.prompt("Ingresa la frase que quieras: ")
-        let entrada2 = window.prompt("Ingresa otra frase que tu quieras que contenga parte de la primera: ")
+        let entrada1 = window.prompt("Ingresa el carácter que quieres buscar: ");
+        let entrada2 = window.prompt("Ingresa una palabra: ");
 
-        
+        let resultado = entrada2.split(entrada1);
+
+        document.write(resultado.join("<b>" + entrada1 + "</b>"));
     </script>
 </body>
 </html>
