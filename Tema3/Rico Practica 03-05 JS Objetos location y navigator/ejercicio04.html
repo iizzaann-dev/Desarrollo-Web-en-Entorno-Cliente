@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 4</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-05 JS Objetos location y navigator</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 04</h2>
+    <input type="text" id="url" placeholder="Introduce una URL">
+    <input type="text" id="url" placeholder="Introduce una URL">
+    <button onclick="cargar()">Cargar URL</button>
+    <button onclick="preguntar()">Usar prompt</button>
+
+    <script>
+        function cargar() {
+            location.assign(document.getElementById("url").value);
+        }
+
+        function preguntar() {
+            let url = prompt("Introduce una URL");
+            if (url) {
+                location.assign(url);
+            }
+        }
+    </script>
+</body>
+</html>

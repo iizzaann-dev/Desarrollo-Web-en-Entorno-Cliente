@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio1 0</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-04 JS Objetos Alto nivel y Objeto window</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 10</h2>
+
+    <script>
+        let myInterval;
+        let color1 = "yellow";
+        let color2 = "pink";
+
+        function iniciarIntervalo() {
+            clearInterval(myInterval);
+
+            const entrada = prompt("Introduce intervalo (ms), color1 y color2 separados por coma (ej: 500,yellow,pink):");
+
+            if (entrada) {
+                const partes = entrada.split(",");
+                const intervaloMs = parseInt(partes[0], 10) || 500;
+
+                color1 = (partes[1] || "yellow").trim();
+                color2 = (partes[2] || "pink").trim();
+
+                myInterval = setInterval(setColor, intervaloMs);
+            }
+        }
+
+        function setColor() {
+            let x = document.body;
+
+            if (x.style.backgroundColor == color1) {
+                x.style.backgroundColor = color2;
+            } else {
+                x.style.backgroundColor = color1;
+            }
+        }
+
+        function stopColor() {
+            clearInterval(myInterval);
+        }
+
+        iniciarIntervalo();
+    </script>
+
+</body>
+</html>

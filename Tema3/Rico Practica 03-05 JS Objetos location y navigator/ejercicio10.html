@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio1 0</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-05 JS Objetos location y navigator</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 10</h2>
+    <iframe id="mapa" width="500" height="400"></iframe>
+
+    <script>
+        let mapa = document.getElementById("mapa");
+        let url = "https://www.google.es/maps/@36.643675,-4.4902875,15z&output=embed";
+
+        mapa.src = "about:blank";
+        mapa.contentWindow.location.assign(url);
+    </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 1</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-06 JS Objetos document y frame</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 01</h2>
+    <script>
+        function mostrar(nombre, coleccion) {
+            document.write("<h3>" + nombre + "</h3>");
+            for (let i = 0; i < coleccion.length; i++) {
+                document.write(coleccion[i].outerHTML + "<br>");
+            }
+        }
+
+        mostrar("Anchors", document.anchors);
+        mostrar("Applets", document.applets);
+        mostrar("Links", document.links);
+        mostrar("Forms", document.forms);
+        mostrar("Images", document.images);
+        mostrar("Scripts", document.scripts);
+        mostrar("StyleSheets", document.styleSheets);
+
+        document.write("<h3>Cookies</h3>" + document.cookie);
+    </script>
+</body>
+</html>
