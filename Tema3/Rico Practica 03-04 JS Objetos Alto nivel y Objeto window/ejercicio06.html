@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <script>
+        let intervalo = setInterval(dihola, 1000, "Hello");
+
+        setTimeout(function() {
+            clearInterval(intervalo);
+        }, 5000);
+
+        function dihola(valor) {
+            document.write(valor + "<br>");
+        }
+    </script>
+</body>
+</html>
