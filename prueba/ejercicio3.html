@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>~/Desktop/DAW/DWEC/prueba</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 3</h2>
+
+    <form action="procesar.php" method="post">
+        <fieldset>
+            <legend>Datos personales</legend>
+    
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+    
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+    
+            <label for="pass">Contraseña:</label>
+            <input type="password" id="pass" name="pass" required>
+    
+            <label for="pais">País:</label>
+            <select id="pais" name="pais">
+                <option value="es">España</option>
+                
+            </select>
+    
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" cols="30"></textarea>
+    
+            <input type="checkbox" id="acepto" name="acepto" required>
+            <label for="acepto">Acepto los términos</label>
+    
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Borrar">
+        </fieldset>
+    </form>
+    <script>
+        
+    </script>
+</body>
+</html>
