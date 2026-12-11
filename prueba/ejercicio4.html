@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 4</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>~/Desktop/DAW/DWEC/prueba</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 4</h2>
+    
+
+    <form>
+        <fieldset>
+            <legend>Fechas con date.js</legend>
+            <input type="button" id="btnDatejs" value="Calcular fechas">
+        </fieldset>
+    </form>
+    <div id="salida4"></div>
+
+    <script src="date.js"></script>
+    <script>
+        const formato = "dddd dd/MM/yyyy HH:mm";
+
+        const ayer = Date.today().addDays(-1);
+        const martesMesPasado = Date.today().addMonths(-1).moveToNthOccurrence(2, 2);
+        const domingoOctubre = Date.today().set({month: 9, day: 1}).moveToNthOccurrence(0, 1);
+        const lunesAnioPasado = Date.today().addYears(-1).set({month: 0, day: 1}).moveToNthOccurrence(1, 1);
+        const dosAnios = Date.today().addYears(2);
+        const mananaTarde = Date.today().addDays(1).set({hour: 18, minute: 30});
+
+        document.getElementById("btnDatejs").addEventListener("click", function() {
+        document.getElementById("salida4").innerHTML =
+            "<ol>" +
+                `<li>Ayer: ${ayer.toString(formato)}</li>` +
+                `<li>Segundo martes del mes pasado: ${martesMesPasado.toString(formato)}</li>` +
+                `<li>Primer domingo de octubre: ${domingoOctubre.toString(formato)}</li>` +
+                `<li>Primer lunes del año pasado: ${lunesAnioPasado.toString(formato)}</li>` +
+                `<li>Dentro de dos años: ${dosAnios.toString(formato)}</li>` +
+                `<li>Mañana a las 18:30: ${mananaTarde.toString(formato)}</li>` +
+            "</ol>";
+        });
+    </script>
+
+</body>
+</html>
