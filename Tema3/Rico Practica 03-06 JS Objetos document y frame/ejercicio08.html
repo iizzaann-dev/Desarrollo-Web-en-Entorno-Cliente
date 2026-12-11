@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 8</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-06 JS Objetos document y frame</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 08</h2>
+    <h1>Una cabecera h1</h1>
+    <h2>Una cabecera h2</h2>
+    <p>Un parrafo</p>
+    <span>Torremolinos</span>
+
+    <p id="explica"></p>
+    <h2 id="elemento"></h2>
+
+    <script>
+        etiqueta = prompt("Ingrese la etiqueta que deseas seleccionar (p,h1,h2,span):", "");
+
+        const collection = document.getElementsByTagName(etiqueta);
+
+        document.getElementById("explica").innerHTML = "El contenido de la etiqueta " + etiqueta + " es:";
+
+        document.getElementById("elemento").innerHTML = collection[0].innerHTML;
+    </script>
+
+</body>
+</html>

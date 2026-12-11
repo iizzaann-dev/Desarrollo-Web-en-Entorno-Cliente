@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 5</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-03 JS Objetos Boolean y Date</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 05</h2>
+    <script type="text/javascript" src="../date.js">
+        const cumpleMes = 5;
+        const cumpleDia = 15;
+        document.write("Hoy: " + Date.today() + "<br>");
+        document.write("Proximo lunes: " + Date.today().next().monday() + "<br>");
+        document.write("Hoy a las 23:00: " + Date.today().at({hour: 23, minute: 0}) + "<br>");
+        document.write("Hoy dentro de un ano: " + Date.today().add(1).year() + "<br>");
+        document.write("Cumpleanos este ano: " + Date.today().set({month: cumpleMes, day: cumpleDia}) + "<br>");
+        document.write("Primer lunes del mes que viene: " + Date.today().add(1).month().moveToFirstDayOfMonth().monday() + "<br>");
+        document.write("Es hoy viernes?: " + Date.today().is().friday() + "<br>");
+        document.write("Hace un mes fue septiembre?: " + (-1).month().fromNow().is().september() + "<br>");
+
+    </script>
+
+</body>
+</html>

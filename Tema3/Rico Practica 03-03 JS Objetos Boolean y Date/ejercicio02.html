@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 2</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-03 JS Objetos Boolean y Date</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 02</h2>
+    <script>
+        let dia = new Date("11/06/2023");
+        const tiempoTranscurrido = Date.now();
+        const hoy = new Date(tiempoTranscurrido);
+        const diferenciaMs = hoy.getTime() - dia.getTime();
+        const segundos = Math.floor(diferenciaMs / 1000);
+        const horas = Math.floor(diferenciaMs / (1000 * 60 * 60));
+        const dias = Math.floor(diferenciaMs / (1000 * 60 * 60 * 24));
+        const anos = Math.floor(dias / 365.25);
+        document.write("Segundos: " + segundos + "<br>");
+        document.write("Horas: " + horas + "<br>");
+        document.write("Dias: " + dias + "<br>");
+        document.write("Anos: " + anos + "<br>");
+    </script>
+
+</body>
+</html>

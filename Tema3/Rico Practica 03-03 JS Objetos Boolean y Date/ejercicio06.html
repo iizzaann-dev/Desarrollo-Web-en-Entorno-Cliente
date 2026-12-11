@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 6</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-03 JS Objetos Boolean y Date</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 06</h2>
+    <script type="text/javascript" src="date.js"></script>
+    <script>
+        document.write("Date.today() -> " + Date.today() + "<br>");
+        document.write("Date.today().next().friday() -> " + Date.today().next().friday() + "<br>");
+        document.write("Date.today().last().monday() -> " + Date.today().last().monday() + "<br>");
+        document.write("new Date().next().march() -> " + new Date().next().march() + "<br>");
+        document.write("new Date().last().week() -> " + new Date().last().week() + "<br>");
+        document.write("Date.today().is().friday() -> " + Date.today().is().friday() + "<br>");
+        document.write("Date.today().is().fri() -> " + Date.today().is().fri() + "<br>");
+        document.write("Date.today().is().november() -> " + Date.today().is().november() + "<br>");
+        document.write("Date.today().is().nov() -> " + Date.today().is().nov() + "<br>");
+        document.write("Date.today().is().weekday() -> " + Date.today().is().weekday() + "<br>");
+        document.write("Date.today().addDays(1) -> " + Date.today().addDays(1) + "<br>");
+        document.write("Date.today().addMonths(-3) -> " + Date.today().addMonths(-3) + "<br>");
+        document.write("Date.today().add(1).day() -> " + Date.today().add(1).day() + "<br>");
+        document.write("Date.today().add(-3).months() -> " + Date.today().add(-3).months() + "<br>");
+        document.write("(1).day().fromNow() -> " + (1).day().fromNow() + "<br>");
+        document.write("(3).months().ago() -> " + (3).months().ago() + "<br>");
+        var n = 6;
+        document.write("n.months().fromNow() -> " + n.months().fromNow() + "<br>");
+        document.write("Date.monday() -> " + Date.monday() + "<br>");
+        document.write("Date.mon() -> " + Date.mon() + "<br>");
+        document.write("Date.march() -> " + Date.march() + "<br>");
+        document.write("Date.mar() -> " + Date.mar() + "<br>");
+        document.write("Date.today().first().thursday() -> " + Date.today().first().thursday() + "<br>");
+        document.write("Date.today().second().thursday() -> " + Date.today().second().thursday() + "<br>");
+        document.write("Date.march().third().thursday() -> " + Date.march().third().thursday() + "<br>");
+        document.write("Date.october().fourth().sunday() -> " + Date.october().fourth().sunday() + "<br>");
+        document.write("Date.today().fifth().sunday() -> " + Date.today().fifth().sunday() + "<br>");
+        document.write("Date.october().final().sunday() -> " + Date.october().final().sunday() + "<br>");
+        document.write("Date.january().first().monday() -> " + Date.january().first().monday() + "<br>");
+        document.write("Date.december().final().friday() -> " + Date.december().final().friday() + "<br>");
+        document.write("Date.today().at('6:15pm') -> " + Date.today().at("6:15pm") + "<br>");
+        var time = {hour: 18, minute: 15};
+        document.write("Date.today().at(time) -> " + Date.today().at(time) + "<br>");
+        var birthDayParty = {month: 1, day: 20, hour: 20, minute: 30};
+        document.write("Date.today().set(birthDayParty) -> " + Date.today().set(birthDayParty) + "<br>");
+    </script>
+
+</body>
+</html>

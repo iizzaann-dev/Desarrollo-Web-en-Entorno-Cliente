@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>~/Desktop/DAW/DWEC/prueba</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 2</h2>
+
+    <form method="post">
+        <fieldset>
+            <legend>Cronómetro</legend>
+            <input type="button" name="boton" id="boton" value="Empezar/Parar">
+            <input type="reset" value="Borrar">
+            <div id="cronometro">0,000</div>
+        </fieldset>
+    </form>
+
+    
+
+    <script>
+        const pantalla = document.getElementById("cronometro");
+        const boton = document.getElementById("boton");
+        let intervalo = null;
+        let inicio = 0;
+
+        boton.addEventListener("click", () => {
+            if (intervalo) {
+                // PARAR: detenemos el temporizador y mostramos el tiempo exacto
+                clearInterval(intervalo);
+                intervalo = null;
+                const total = (Date.now() - inicio) / 1000;
+                pantalla.textContent = `Han pasado ${segundos.toFixed(3).replace(".", ",")} segundos`;
+            } else {
+                // EMPEZAR: guardamos el momento de inicio y actualizamos cada 10 ms
+                inicio = Date.now();
+                intervalo = setInterval(() => {
+                    const segundos = (Date.now() - inicio) / 1000;
+                    pantalla.textContent = `Han pasado ${segundos.toFixed(3).replace(".", ",")} segundos`;
+                }, 10);
+            }
+        });
+    </script>
+</body>
+</html>

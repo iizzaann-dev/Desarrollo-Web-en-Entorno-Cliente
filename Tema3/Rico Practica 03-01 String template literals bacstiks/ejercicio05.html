@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 5</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-01 String template literals bacstiks</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 05</h2>
+    <script>
+        
+        const nombre = "Raquel";
+        const hobby = "leer libros de ciencia ficción";
+
+        let frase = `A ${nombre} le encanta ${hobby}`;
+
+        console.log("La longitud de la frase es: ", frase.length);
+
+        if(frase.includes("ficcion") || frase.includes("ficción")){
+            console.log("La frase incluye la palabra ficción.")
+        }else{
+            console.log("La frase no incliye la palabra ficción.")
+        }
+
+        frase.replace("ficción", "aventuras");
+
+        console.log(frase);
+
+        frase = frase.toLowerCase();
+
+        console.log(frase);
+
+        frase = frase.toUpperCase();
+
+        console.log(frase);
+
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio1 3</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-02 JS Objeto  Number y Math</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 13</h2>
+    <script>
+        let num = Number(prompt("Introduce una cantidad"));
+
+        alert("Euros: " + num.toLocaleString("es-ES", {
+            style: "currency",
+            currency: "EUR"
+        }));
+
+        alert("Yenes: " + num.toLocaleString("ja-JP", {
+            style: "currency",
+            currency: "JPY"
+        }));
+
+        alert("Mínimo 3 decimales: " + num.toLocaleString("es-ES", {
+            minimumFractionDigits: 3
+        }));
+
+        alert("Mínimo y máximo 3 decimales: " + num.toLocaleString("es-ES", {
+            minimumFractionDigits: 3,
+            maximumFractionDigits: 3
+        }));
+    </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 9</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-05 JS Objetos location y navigator</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 09</h2>
+    <!DOCTYPE html>
+<html>
+<body>
+
+<h1>Geolocalización</h1>
+<p id="demo"></p>
+
+    <script>
+        navigator.geolocation.getCurrentPosition(showPosition, showError);
+
+        function showPosition(position) {
+            document.getElementById("demo").innerHTML =
+                "Latitude: " + position.coords.latitude + "<br>" +
+                "Longitude: " + position.coords.longitude;
+        }
+
+        function showError() {
+            document.getElementById("demo").innerHTML = "No se pudo obtener la ubicación";
+        }
+    </script>
+
+</body>
+</html>
+</body>
+</html>

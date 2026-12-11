@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 3</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-01 String template literals bacstiks</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 03</h2>
+    <script>
+        const nombre = " manolo lama ";
+        const producto = " teclado mecanico rgb";
+        const fecha = "09/10/2025";
+
+        nombreNuevo = nombre.split(" ").map(palabra=> palabra.charAt(0).toUpperCase() + palabra.slice(1)).join(" ");
+
+        let resultado = `Hola ${nombreNuevo}, tu pedido del producto ${producto} se enviará el ${fecha}`;
+        resultado = resultado.toUpperCase();
+
+        console.log(resultado);
+        </script>
+</body>
+</html>

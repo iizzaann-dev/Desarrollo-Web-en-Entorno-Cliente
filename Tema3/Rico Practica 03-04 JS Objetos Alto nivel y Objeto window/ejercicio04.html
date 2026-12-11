@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 4</title>
+</head>
+<body>
+    <h1>03-04 JS Objetos Alto nivel y Objeto window</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 04</h2>
+    <script>
+        let url = prompt("Ingresa un url: ");
+        const ventanaNueva = window.open(url, "ventanaNueva", "width=800,height=600");
+
+        if(ventanaNueva != null){
+
+            console.log("defaultStatus: ", ventanaNueva.defaultStatus);
+            console.log("length: ", ventanaNueva.length);
+            console.log("location: ", ventanaNueva.location);
+            console.log("name: ", ventanaNueva.name);
+
+        }else{
+            console.log("No se pudo abrir la ventana emergente.");
+        }
+    </script>
+</body>
+</html>

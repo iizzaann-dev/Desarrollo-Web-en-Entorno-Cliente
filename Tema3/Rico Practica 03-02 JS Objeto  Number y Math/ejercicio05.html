@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio0 5</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>03-02 JS Objeto  Number y Math</h1>
+    <h2>Izan Rico Blanco</h2>
+    <h2 class="titulo_ejercicios">Ejercicio 05</h2>
+    <script>
+        let grados = Number(prompt("Introduce un ángulo entre 0 y 360"));
+
+        if (grados >= 0 && grados <= 360) {
+            let radianes = (grados / 180) * Math.PI;
+            alert("Radianes: " + radianes);
+        } else {
+            alert("Error: el ángulo debe estar entre 0 y 360");
+        }
+    </script>
+</body>
+</html>
