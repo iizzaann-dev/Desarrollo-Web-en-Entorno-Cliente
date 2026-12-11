@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+fieldset {
+    padding: 12px;
+}
+
+input[type="number"],
+input[type="text"] {
+    margin-right: 10px;
+}
+
+div[id^="salida"] {
+    margin: 10px 0 25px;
+    min-height: 24px;
+}
+
+img.num {
+    height: 60px;
+    margin: 2px;
+}
+
+img.carta {
+    height: 110px;
+    margin: 2px;
+}
+
+img.resultado {
+    height: 80px;
+}
+
+.muestra {
+    width: 80px;
+    height: 40px;
+    border: 1px solid #333;
+    margin-bottom: 8px;
+}
